@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="20" role="img" aria-label="Pest">
+  <title>Pest</title>
+  <rect width="54" height="20" rx="3" fill="#FF2D20"/>
+  <!-- P from the official Pest wordmark at https://pestphp.com/ -->
+  <path transform="translate(5 3.5) scale(.13)" fill="white" d="M16.607 27.51 22.994 0h85.181L93.484 63.272H36.697l-8.303 35.763H0l14.69-63.272h56.788l1.916-8.253z"/>
+  <text x="24" y="14" fill="white" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11">Pest</text>
+</svg>
